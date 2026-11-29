@@ -5,7 +5,7 @@
  * para desplazarse por la pantalla respetando los límites del área de juego.
  * 
  * @author DanielaMP
- * @version 1.0
+ * @version 2.0
  */
 public class Nave {
 
