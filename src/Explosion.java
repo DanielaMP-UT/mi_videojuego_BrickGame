@@ -11,7 +11,7 @@ import java.awt.Color;
  * @author DanielaMP
  * @version 2.0
 */
-class Explosion {
+public class Explosion {
     /** Coordenada X e Y donde se origina la explosión. */
     int x, y;
 
