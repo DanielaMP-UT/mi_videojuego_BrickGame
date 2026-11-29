@@ -9,7 +9,7 @@ import java.awt.Color;
  * durante un breve periodo de tiempo.
  * 
  * @author DanielaMP
- * @version 1.0
+ * @version 2.0
 */
 class Explosion {
     /** Coordenada X e Y donde se origina la explosión. */
