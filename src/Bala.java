@@ -5,7 +5,7 @@
  * y su detección de límites.
  * 
  * @author DanielaMP
- * @version 1.0
+ * @version 2.0
  */
 public class Bala {
     /** Coordenada X actual de la bala en la pantalla. */
