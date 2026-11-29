@@ -15,7 +15,7 @@ import java.util.Random;
  * la lógica de las naves, las balas, los niveles y las colisiones.
  *
  * @author DanielaMP
- * @version 1.0
+ * @version 2.0
 */
 public class App extends Frame implements KeyListener {
     /** Posición inicial en el eje X de la nave del jugador */ 
