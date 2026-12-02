@@ -39,7 +39,7 @@ Se agregaron comentarios especiales (bloques `/** ... */`) en todos los archivos
 Se utilizaron etiquetas especiales como `@author` (autor del código), `@version` (versión del proyecto), `@param` (parámetros de métodos) y `@return` (valores devueltos).
 
 ### 2. Preparación del entorno
-Se abrió la terminal integrada en **Visual Studio Code** (Terminal -> New Terminal). Asegurándonos de estar en la raíz del proyecto.
+Se abre la terminal integrada en **Visual Studio Code** (Terminal -> New Terminal). Asegurándonos de estar en la raíz del proyecto.
 
 ### 3. Ejecución del comando Javadoc
 1. Nos ubicamos en la carpeta `src` por medio de la terminal, donde están los archivos `.java`:
@@ -59,11 +59,11 @@ Se abrió la terminal integrada en **Visual Studio Code** (Terminal -> New Termi
 *   `App.java ...`: Archivos fuente a procesar.
 
 ### 4. Visualización de los resultados
-Al terminar, se generaró automáticamente la carpeta `docs` en la raíz del proyecto. Dentro de ella se generaron los archivos:
+Al terminar, se generara automáticamente la carpeta `docs` en la raíz del proyecto. Dentro de ella se generaron los archivos:
 
 *   `index.html` - Página principal de la documentación.
 *   `App.html`, `Nave.html`, `Bala.html`, `Explosion.html` - Documentación de cada clase.
 *   `allclasses-index.html` - Índice de todas las clases.
 *   `stylesheet.css` - Hoja de estilos.
 
-Para visualizar, se accedió al archivo `index.html` y se abre con el navegador de tu preferencia.
+Para visualizar, se accede al archivo `index.html` y se abre con el navegador de tu preferencia.
