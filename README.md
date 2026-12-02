@@ -13,14 +13,19 @@ Para ejecutar este proyecto y generar su documentación, necesitas tener instala
 2. Abre una terminal (`Terminal -> New Terminal`).
 3. Navega hasta la carpeta `src` donde se encuentran los archivos `.java`:
 
-   ```bash
-   cd src
+    ```bash
+    cd src
 
 ## Compila los archivos Java:
- javac App.java Nave.java Bala.java Explosion.java
+
+```bash
+javac App.java Nave.java Bala.java Explosion.java
+```
 
  ## Ejecuta el juego:
- java App
+```bash
+java App
+```
 
 
  ## Documentación (Javadoc)
@@ -43,6 +48,7 @@ Se abrió la terminal integrada en **Visual Studio Code** (Terminal -> New Termi
    `cd src`
 
 2. Ejecutamos el comando para generar la documentación. Este comando creará una carpeta llamada `docs` en la raíz del proyecto:
+    
    `javadoc -d ../docs -author -version App.java Nave.java Bala.java Explosion.java`
 
 *(Nota: para generar la nueva versión sin borrar la anterior, solo se cambió `../docs` por `../docs_v2` ).*
