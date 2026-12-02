@@ -17,7 +17,6 @@ Para ejecutar este proyecto y generar su documentación, necesitas tener instala
     cd src
 
 ## Compila los archivos Java:
-
 ```bash
 javac App.java Nave.java Bala.java Explosion.java
 ```
@@ -26,7 +25,6 @@ javac App.java Nave.java Bala.java Explosion.java
 ```bash
 java App
 ```
-
 
  ## Documentación (Javadoc)
 El código del proyecto está completamente documentado utilizando el estándar **Javadoc**. Esto permite generar un sitio web con toda la documentación técnica (clases, métodos, parámetros) de manera automática.
@@ -45,12 +43,13 @@ Se abrió la terminal integrada en **Visual Studio Code** (Terminal -> New Termi
 
 ### 3. Ejecución del comando Javadoc
 1. Nos ubicamos en la carpeta `src` por medio de la terminal, donde están los archivos `.java`:
-   `cd src`
+   ```bash
+    cd src
 
 2. Ejecutamos el comando para generar la documentación. Este comando creará una carpeta llamada `docs` en la raíz del proyecto:
-    
+    ```bash
    `javadoc -d ../docs -author -version App.java Nave.java Bala.java Explosion.java`
-
+    ```
 *(Nota: para generar la nueva versión sin borrar la anterior, solo se cambió `../docs` por `../docs_v2` ).*
 
 **Descripción del comando:**
@@ -60,7 +59,6 @@ Se abrió la terminal integrada en **Visual Studio Code** (Terminal -> New Termi
 *   `App.java ...`: Archivos fuente a procesar.
 
 ### 4. Visualización de los resultados
-
 Al terminar, se generaró automáticamente la carpeta `docs` en la raíz del proyecto. Dentro de ella se generaron los archivos:
 
 *   `index.html` - Página principal de la documentación.
